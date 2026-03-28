@@ -1,25 +1,8 @@
-# lorem
-
-Generate placeholder text.
-
-One file. Zero deps. Fills space.
-
+# lorem-gen
+Lorem ipsum generator. Zero dependencies.
 ## Usage
-
 ```bash
-python3 lorem.py               # 1 paragraph
-python3 lorem.py 3             # 3 paragraphs
-python3 lorem.py words 50      # 50 words
-python3 lorem.py sentences 10  # 10 sentences
-python3 lorem.py chars 280     # exactly 280 characters
-python3 lorem.py list 5        # bullet list
-python3 lorem.py html 3        # HTML paragraphs
+python3 lorem.py paragraphs -n 5
+python3 lorem.py words -n 100
+python3 lorem.py sentences -n 10 --seed 42
 ```
-
-## Requirements
-
-Python 3.8+. No dependencies.
-
-## License
-
-MIT
